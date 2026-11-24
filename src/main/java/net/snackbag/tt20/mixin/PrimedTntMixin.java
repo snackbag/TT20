@@ -15,6 +15,6 @@ public class PrimedTntMixin {
             ordinal = 0
     )
     private int tt20$tnt(int original) {
-        return TT20.config.tntAcceleration() ? original + TT20.TPS_CALCULATOR.applicableMissedTicks() : original;
+        return TT20.config.tntAcceleration() ? original - TT20.TPS_CALCULATOR.applicableMissedTicks() : original;
     }
 }

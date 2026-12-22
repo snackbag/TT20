@@ -85,8 +85,14 @@ def supportedVersions = [
         "1.21.9":  [ "1.21.9", "1.21.10" ],
         "1.21.11": [ "1.21.11" ],
         "26.1.1":  [ "26.1", "26.1.1", "26.1.2", "26.2" ],
-        "26.3":    [ "26.3" ]
+        "26.3":    [ "26.3" ],
+        "26.4.1":  [ "26.4", "26.4.1" ]
 ]
+
+def publishMinecraftVersions = supportedVersions[project.minecraft_version]
+if (publishMinecraftVersions == null) {
+    throw new GradleException("No publishing Minecraft versions configured for ${project.minecraft_version}")
+}
 
 def parseChangelog = { ->
     def file = rootProject.file("CHANGELOG.md")
@@ -356,7 +362,7 @@ publishMods {
     curseforge {
         projectId = "1368326"
         accessToken = System.getenv("CURSEFORGE_TOKEN")
-        minecraftVersions = supportedVersions[project.minecraft_version]
+        minecraftVersions = publishMinecraftVersions
         server = true
         changelogType = "markdown"
     }
@@ -364,7 +370,7 @@ publishMods {
     modrinth {
         projectId = "YS3ZignI"
         accessToken = System.getenv("MODRINTH_TOKEN")
-        minecraftVersions = supportedVersions[project.minecraft_version]
+        minecraftVersions = publishMinecraftVersions
         environment = SERVER_ONLY
     }
 }

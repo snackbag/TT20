@@ -48,3 +48,4 @@ bin/
 build.properties
 
 /publish-builds/
+/.env

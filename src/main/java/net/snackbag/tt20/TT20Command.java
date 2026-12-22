@@ -3,8 +3,13 @@ package net.snackbag.tt20;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.context.CommandContext;
 
-//? if <=1.18.2
-//import net.minecraft.network.chat.TextComponent;
+//? if <=1.18.2 {
+/*import net.minecraft.network.chat.TextComponent;
+*///?}
+
+//? if >26.4 {
+/*import net.minecraft.commands.CommandPermissionLevels;
+*///?}
 
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
@@ -19,7 +24,10 @@ public class TT20Command {
                 Commands.literal("tt20").executes(TT20Command::executeMain)
                         .then(Commands.literal("tps").executes(TT20Command::executeTps))
                         .then(Commands.literal("status").executes(TT20Command::executeStatus))
-                        //? if (>=1.21.11) {
+                        //? if (>=26.4) {
+                        /*.then(Commands.literal("toggle").requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS)).executes(TT20Command::executeToggle))
+                        .then(Commands.literal("reload").requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)).executes(TT20Command::executeReload))
+                        *///?} elif (>=1.21.11) {
                         .then(Commands.literal("toggle").requires(Commands.hasPermission(Commands.LEVEL_ADMINS)).executes(TT20Command::executeToggle))
                         .then(Commands.literal("reload").requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS)).executes(TT20Command::executeReload))
                         //?} else {

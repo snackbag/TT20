@@ -31,7 +31,7 @@ public abstract class ServerPlayerManagerMixin {
         //? if >=1.21.9 {
         if (((ServerPlayerAccessor) player).tt20$getServer().getPlayerList().isOp(player.nameAndId())) {
         //?} else {
-        /*if (player.tt20$getServer().getPlayerList().isOp(player.getGameProfile())) {
+        /*if (player.getServer().getPlayerList().isOp(player.getGameProfile())) {
         *///?}
             sendMessage(player, literal(ModUpdater.updateMessage));
             sendMessage(player, literal("§oOnly operators can see this message"));

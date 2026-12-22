@@ -20,6 +20,7 @@
     "WardenAiMixin",
     "accessor.ServerPlayerAccessor",
     "item.BowItemMixin",
+    "item.CrossbowItemMixin",
     "item.ItemCooldownsMixin",
     "item.ItemEntityMixin",
     "item.ItemStackMixin",

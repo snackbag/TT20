@@ -3,9 +3,7 @@ package net.snackbag.tt20.mixin.item;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
+import net.minecraft.world.item.*;
 import net.snackbag.tt20.TT20;
 import net.snackbag.tt20.util.TPSUtil;
 import org.spongepowered.asm.mixin.Mixin;
@@ -30,7 +28,7 @@ public abstract class ItemStackMixin {
         *///?}
 
         if (!TT20.config.enabled() || !TT20.config.eatingAcceleration() || original == 0) return original;
-        if (this.getItem() == Items.BOW) return original;
+        if (this.getItem() instanceof BowItem || this.getItem() instanceof CrossbowItem) return original;
         return TPSUtil.tt20(original, true);
     }
 }

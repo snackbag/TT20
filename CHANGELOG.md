@@ -1,5 +1,14 @@
 # TT20 Changelog
 
+0.9.4
+=====
+[PATCH 8]
+
+* Bug fixes
+  - Fixed TNT timer increase (#95)
+  - Fixed block instamine (#96)
+  - Fixed crossbow instaload (#98)
+
 0.9.3
 =====
 [PATCH 7]

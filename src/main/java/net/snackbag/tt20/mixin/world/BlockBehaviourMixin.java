@@ -12,13 +12,15 @@ import org.spongepowered.asm.mixin.injection.At;
 @Mixin(BlockBehaviour.class)
 public abstract class BlockBehaviourMixin {
     @ModifyReturnValue(method = "getDestroyProgress", at = @At("RETURN"))
-    private float onBlockBreakingCalc(float original, @Local(argsOnly = true) Player player) {
+    private float tt20$blockBreak(float original, @Local(argsOnly = true) Player player) {
         if (!TT20.config.enabled() || !TT20.config.blockBreakingAcceleration()) return original;
         //? if >=1.20.1 {
         if (player.level().isClientSide()) return original;
         //?} else {
         /*if (player.level.isClientSide()) return original;
         *///?}
-        return original * TPSCalculator.MAX_TPS / (float) TT20.TPS_CALCULATOR.getMostAccurateTPS();
+        if (original >= 1.0F) return original;
+        float accelerated = original * TPSCalculator.MAX_TPS / (float) TT20.TPS_CALCULATOR.getMostAccurateTPS();
+        return Math.min(accelerated, Math.nextDown(1.0F));
     }
 }

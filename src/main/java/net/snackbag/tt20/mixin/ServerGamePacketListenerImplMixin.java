@@ -28,9 +28,9 @@ public class ServerGamePacketListenerImplMixin {
             cancellable = true
     )
     //? if >=26.3 {
-    /*private void onMovedTooQuickly(double requestedX, double requestedY, double requestedZ, float requestedYRot, float requestedXRot, boolean isOnGround, boolean horizontalCollision, CallbackInfo ci) {
+    /*private void tt20$lagback(double requestedX, double requestedY, double requestedZ, float requestedYRot, float requestedXRot, boolean isOnGround, boolean horizontalCollision, CallbackInfo ci) {
     *///?} else {
-    private void onMovedTooQuickly(ServerboundMovePlayerPacket packet, CallbackInfo ci) {
+    private void tt20$lagback(ServerboundMovePlayerPacket packet, CallbackInfo ci) {
      //?}
         if (!TT20.config.vanillaLagback()) ci.cancel();
     }

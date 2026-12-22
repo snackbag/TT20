@@ -20,7 +20,7 @@ public class GameRulesMixin {
     private Object tt20$randomTickSpeed(Object original, @Local(argsOnly = true) GameRule<?> gameRule) {
     //?} else {
     /*@ModifyReturnValue(method = "getInt", at = @At("RETURN"))
-    private int randomTickSpeedAcceleration(int original, @Local(argsOnly = true) GameRules.Key<GameRules.IntegerValue> key) {
+    private int tt20$randomTickSpeed(int original, @Local(argsOnly = true) GameRules.Key<GameRules.IntegerValue> key) {
     *///?}
         if (!TT20.config.enabled() || !TT20.config.randomTickSpeedAcceleration()) return original;
 

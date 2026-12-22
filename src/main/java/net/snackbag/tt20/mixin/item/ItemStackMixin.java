@@ -19,7 +19,7 @@ public abstract class ItemStackMixin {
     //? if >1.20.5 {
     private int tt20$itemUse(int original, @Local(argsOnly = true) LivingEntity livingEntity) {
     //?} else {
-    /*private int onGetMaxUseTime(int original) {
+    /*private int tt20$itemUse(int original) {
     *///?}
         //? if >1.20.5 {
         if (livingEntity.level().isClientSide()) return original;

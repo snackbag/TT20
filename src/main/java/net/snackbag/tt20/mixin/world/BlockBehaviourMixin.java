@@ -19,6 +19,8 @@ public abstract class BlockBehaviourMixin {
         //?} else {
         /*if (player.level.isClientSide()) return original;
         *///?}
-        return original * TPSCalculator.MAX_TPS / (float) TT20.TPS_CALCULATOR.getMostAccurateTPS();
+        if (original >= 1.0F) return original;
+        float accelerated = original * TPSCalculator.MAX_TPS / (float) TT20.TPS_CALCULATOR.getMostAccurateTPS();
+        return Math.min(accelerated, Math.nextDown(1.0F));
     }
 }

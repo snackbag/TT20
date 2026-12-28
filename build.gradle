@@ -239,6 +239,18 @@ loom {
 }
 
 processResources {
+    def mixinConfigFile = rootProject.file("src/main/resources/${modId}.mixins.json")
+    inputs.file(mixinConfigFile)
+    inputs.property "java_compatibility_level", "JAVA_${javaVersion}"
+
+    doLast {
+        project.copy {
+            from(mixinConfigFile)
+            into(destinationDir)
+            expand(["java_compatibility_level": "JAVA_${javaVersion}"])
+        }
+    }
+
     inputs.property "id", modId
     inputs.property "name", modName
     inputs.property "version", modVersion
@@ -277,6 +289,7 @@ processResources {
                         "sources": modSources,
                         "issue": modIssue,
                         "license": modLicense,
+                        "mixins": MIXIN_CONFIG_PATHS.first(),
                         "java": JAVA_COMPATIBILITY,
                         "java_compatibility_level": "JAVA_${javaVersion}",
                 ]

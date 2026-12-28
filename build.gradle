@@ -36,6 +36,9 @@ repositories {
 }
 
 def platformVersion = sc.current.parsed;
+def platform = sc.current.project.split('-', 2)[0]
+def minecraftVersion = sc.current.version
+project.ext.set('loom.platform', platform)
 
 if (platformVersion >= "26.1") {
     apply plugin: 'dev.architectury.loom-no-remap'
@@ -53,8 +56,6 @@ def modHomepage = sc.properties.get('mod.homepage')
 def modSources = sc.properties.get('mod.sources')
 def modIssue = sc.properties.get('mod.issue')
 def modLicense = sc.properties.get('mod.license')
-def minecraftVersion = sc.properties.get('minecraft.version')
-def platform = sc.properties.get('platform')
 def minecraftDependency = sc.properties.get('minecraft.dependency')
 def fabricLoaderVersion = sc.properties.get('deps.fabric_loader')
 

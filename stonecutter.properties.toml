@@ -15,163 +15,97 @@ deps.fabric_loader = "0.20.1"
 
 # Versioned deps
 ["fabric-1.19.2"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.19.2"
 minecraft.dependency = " >=1.19 <=1.19.2"
 deps.modmenu = "4.2.0-beta.2"
 
 ["fabric-1.20.1"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.20.1"
 minecraft.dependency = " >=1.20 <1.20.5"
 deps.modmenu = "7.2.2"
 
 ["fabric-1.20.5"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.20.5"
 minecraft.dependency = " >=1.20.5 <=1.20.6"
 deps.modmenu = "10.0.0"
 deps.fabric_api = "0.97.8+1.20.5"
 
 ["fabric-1.21.1"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.21.1"
 minecraft.dependency = " >=1.21 <=1.21.1"
 deps.modmenu = "11.0.4"
 deps.fabric_api = "0.116.10+1.21.1"
 
 ["fabric-1.21.2"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.21.2"
 minecraft.dependency = " >=1.21.2 <=1.21.8"
 deps.modmenu = "12.0.1"
 deps.fabric_api = "0.106.1+1.21.2"
 
 ["fabric-1.21.9"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.21.9"
 minecraft.dependency = " >=1.21.9 <=1.21.10"
 deps.modmenu = "16.0.1"
 deps.fabric_api = "0.134.1+1.21.9"
 
 ["fabric-1.21.11"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "1.21.11"
 minecraft.dependency = " =1.21.11"
 deps.modmenu = "17.0.0"
 deps.fabric_api = "0.141.3+1.21.11"
 
 ["fabric-26.1.1"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "26.1.1"
 minecraft.dependency = " >=26.1 <26.3"
 deps.modmenu = "18.0.2"
 deps.fabric_api = "0.145.4+26.1.1"
 
 ["fabric-26.3"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "26.3"
 minecraft.dependency = " >=26.3"
 deps.modmenu = "21.0.1"
 deps.fabric_api = "0.160.6+26.3"
 
 ["fabric-26.4.1"]
-platform = "fabric"
-loom.platform = "fabric"
-minecraft.version = "26.4.1"
 minecraft.dependency = " >=26.4"
 deps.modmenu = "22.0.0-rc.3"
 deps.fabric_api = "0.170.0+26.4.1"
 
 ["forge-1.18.2"]
-platform = "forge"
-loom.platform = "forge"
-minecraft.version = "1.18.2"
 minecraft.dependency = "[1.18, 1.18.2]"
 deps.forge = "40.3.12"
 
 ["forge-1.19.2"]
-platform = "forge"
-loom.platform = "forge"
-minecraft.version = "1.19.2"
 minecraft.dependency = "[1.19, 1.19.2]"
 deps.forge = "43.5.2"
 
 ["forge-1.20.1"]
-platform = "forge"
-loom.platform = "forge"
-minecraft.version = "1.20.1"
 minecraft.dependency = "[1.20.1, 1.20.4]"
 deps.forge = "47.4.18"
 
 ["neoforge-1.20.3"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.20.3"
 minecraft.dependency = "[1.20.3, 1.20.4]"
 deps.neoforge = "20.3.8-beta"
 
 ["neoforge-1.20.5"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.20.5"
 minecraft.dependency = "[1.20.5, 1.20.6]"
 deps.neoforge = "20.5.21-beta"
 
 ["neoforge-1.21.1"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.21.1"
 minecraft.dependency = "[1.21, 1.21.1]"
 deps.neoforge = "21.1.224"
 
 ["neoforge-1.21.2"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.21.2"
 minecraft.dependency = "[1.21.2, 1.21.8]"
 deps.neoforge = "21.2.1-beta"
 
 ["neoforge-1.21.9"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.21.9"
 minecraft.dependency = "[1.21.9, 1.21.10]"
 deps.neoforge = "21.9.16-beta"
 
 ["neoforge-1.21.11"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "1.21.11"
 minecraft.dependency = "[1.21.11]"
 deps.neoforge = "21.11.48"
 
 ["neoforge-26.1.1"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "26.1.1"
 minecraft.dependency = "[26.1, 26.3)"
 deps.neoforge = "26.1.1.10-beta"
 
 ["neoforge-26.3"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "26.3"
 minecraft.dependency = "[26.3,)"
 deps.neoforge = "26.3.0.103"
 
 ["neoforge-26.4.1"]
-platform = "neoforge"
-loom.platform = "neoforge"
-minecraft.version = "26.4.1"
 minecraft.dependency = "[26.4,)"
 deps.neoforge = "26.4.1.5-beta"

@@ -63,13 +63,13 @@ List<String> MIXIN_CONFIG_PATHS = ["${modId}.mixins.json"]
 
 JavaVersion JAVA_COMPATIBILITY
 
-if (platformVersion >= "26.1") { // 26.1
+if (platformVersion >= "26.1") {
     JAVA_COMPATIBILITY = JavaVersion.VERSION_25
-} else if (platformVersion >= "1.20.5") { // 1.20.5
+} else if (platformVersion >= "1.20.5") {
     JAVA_COMPATIBILITY = JavaVersion.VERSION_21
-} else if (platformVersion >= "1.18") { // 1.18
+} else if (platformVersion >= "1.18") {
     JAVA_COMPATIBILITY = JavaVersion.VERSION_17
-} else if (platformVersion >= "1.17") { // 1.17
+} else if (platformVersion >= "1.17") {
     JAVA_COMPATIBILITY = JavaVersion.VERSION_16
 } else {
     JAVA_COMPATIBILITY = JavaVersion.VERSION_1_8

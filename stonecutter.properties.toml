@@ -1,17 +1,18 @@
 # Metadata
-mod.id = "mod_id"
-mod.name = "Mod Name"
-mod.version = "1.0.0"
-mod.group = "net.template"
-mod.description = "mod description"
-mod.authors = "Author"
-mod.homepage = "https://modrinth.com/mod/my-mod/"
-mod.sources = "https://github.com/Author/MyMod/"
-mod.issue = "https://github.com/Author/MyMod/issues/"
-mod.license = "All Rights Reserved"
+mod.id = "tt20"
+mod.name = "TT20"
+mod.version = "0.9.4"
+mod.group = "net.snackbag"
+mod.description = "TT20 helps reduce lag by optimizing how ticks work when the server's TPS is low."
+mod.authors = "JX_Snack, Lemonnik"
+mod.homepage = "https://modrinth.com/mod/TT20/"
+mod.sources = "https://github.com/snackbag/TT20"
+mod.issue = "https://github.com/snackbag/TT20/issues"
+mod.license = "PolyForm Shield License 1.0.0"
 
 # Shared deps
 deps.fabric_loader = "0.20.1"
+deps.shit = "1.2.3"
 
 # Versioned deps
 ["fabric-1.19.2"]

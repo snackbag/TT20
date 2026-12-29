@@ -198,7 +198,7 @@ dependencies {
         implementation(include("io.github.llamalad7:mixinextras-neoforge:0.5.3"))
     }
 
-    implementation "net.snackbag:shit:${project.shit_version}"
+    implementation "net.snackbag:shit:${sc.properties.get('deps.shit')}"
 }
 
 loom {

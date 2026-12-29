@@ -116,7 +116,7 @@ def getChangelog = {
     def matcher = changelog =~ pattern
 
     if (!matcher.find()) {
-        println("Couldn't find changelog for version ${modVersion}")
+        throw new GradleException("Couldn't find changelog for version ${modVersion}")
     } else {
         def versionChangelog = matcher.group(1).trim()
         def patchPattern = ~/(?m)^[ \t]*\[PATCH\s+(\d+)\][ \t]*\r?$/

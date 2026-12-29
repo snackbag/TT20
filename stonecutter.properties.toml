@@ -2,6 +2,7 @@
 mod.id = "tt20"
 mod.name = "TT20"
 mod.version = "0.9.4"
+mod.patch = "8"
 mod.group = "net.snackbag"
 mod.description = "TT20 helps reduce lag by optimizing how ticks work when the server's TPS is low."
 mod.authors = "JX_Snack, Lemonnik"
